@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade | [Nome do App]</title>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light;
+  --fundo: #f7f9fb;
+  --texto: #16212e;
+  --suave: #526173;
+  --destaque: #0b5d6b;
+  --linha: #d5dee7;
+  --campo: #ffe9a8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --fundo: #111820;
+    --texto: #e6edf3;
+    --suave: #9dadbd;
+    --destaque: #6cc7d4;
+    --linha: #2b3845;
+    --campo: #5a4a12;
+  }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  background: var(--fundo);
+  color: var(--texto);
+  font: 1.0625rem/1.65 "Atkinson Hyperlegible", system-ui, sans-serif;
+}
+.pagina { max-width: 46rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+header { border-bottom: 3px solid var(--destaque); padding-bottom: 1.5rem; }
+h1 { font-size: clamp(2rem, 7vw, 3rem); line-height: 1.1; }
+header p, footer { color: var(--suave); margin-top: .75rem; }
+nav { margin: 2rem 0; }
+nav ol { padding-left: 1.4rem; columns: 2 15rem; }
+a { color: var(--destaque); text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--destaque); outline-offset: 2px; }
+section { padding-top: 2rem; }
+h2 { font-size: 1.35rem; color: var(--destaque); margin-bottom: .6rem; }
+p + p, p + ul, ul + p { margin-top: .75rem; }
+ul { padding-left: 1.4rem; }
+.tabela { overflow-x: auto; margin-top: 1rem; }
+table { width: 100%; min-width: 32rem; border-collapse: collapse; font-size: .95rem; }
+th, td { text-align: left; vertical-align: top; padding: .7rem .6rem; border-bottom: 1px solid var(--linha); }
+th { border-bottom-width: 2px; }
+mark { background: var(--campo); color: inherit; padding: 0 .2em; }
+footer { border-top: 1px solid var(--linha); margin-top: 3rem; padding-top: 1rem; font-size: .9rem; }
+@media print { nav { display: none; } }
+</style>
+</head>
+<body>
+<div class="pagina">
+  <header>
+    <h1>Política de Privacidade</h1>
+    <p>Aplicativo <mark>msn pri</mark>. Última atualização: <mark>14/12/2026</mark>.</p>
+  </header>
+
+  <nav aria-label="Sumário">
+    <ol>
+      <li><a href="#quem">Quem somos</a></li>
+      <li><a href="#dados">Dados que coletamos</a></li>
+      <li><a href="#compartilhamento">Compartilhamento</a></li>
+      <li><a href="#retencao">Armazenamento e segurança</a></li>
+      <li><a href="#direitos">Seus direitos</a></li>
+      <li><a href="#exclusao">Excluir conta e dados</a></li>
+      <li><a href="#criancas">Crianças e adolescentes</a></li>
+      <li><a href="#mudancas">Mudanças e contato</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <section id="quem">
+      <h2>Quem somos</h2>
+      <p>O <mark>msn pri</mark> é oferecido por <mark>Priscylla Amaral</mark>, responsável (controlador) pelo tratamento dos seus dados pessoais. Esta política segue a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018).</p>
+    </section>
+
+    <section id="dados">
+      <h2>Dados que coletamos</h2>
+      <p>Coletamos apenas o necessário para o funcionamento do aplicativo.</p>
+      <div class="tabela">
+        <table>
+          <thead><tr><th>Dados</th><th>Para quê</th><th>Base legal</th></tr></thead>
+          <tbody>
+            <tr><td>Nome e e-mail</td><td>Criar e acessar sua conta</td><td>Execução de contrato</td></tr>
+            <tr><td>Modelo do aparelho, sistema e registros de erro</td><td>Corrigir falhas e melhorar o app</td><td>Legítimo interesse</td></tr>
+            <tr><td>Registros de acesso (IP, data e hora)</td><td>Segurança e obrigação do Marco Civil da Internet</td><td>Obrigação legal</td></tr>
+            <tr><td><mark>Fotos e email</mark></td><td><mark>Se você quiser para melhorar sua experiência</mark></td><td>Consentimento</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Você pode revogar permissões do aparelho a qualquer momento nas configurações. Alguns recursos podem deixar de funcionar.</p>
+    </section>
+
+    <section id="compartilhamento">
+      <h2>Compartilhamento</h2>
+      <p>Não vendemos seus dados. Podemos compartilhá-los com:</p>
+      <ul>
+        <li>Fornecedores que operam o app: <mark>Supabase</mark>.</li>
+        <li>Autoridades, quando houver obrigação legal ou ordem judicial.</li>
+      </ul>
+      <p>Alguns fornecedores podem tratar dados fora do Brasil. Nesses casos, adotamos as garantias exigidas pela LGPD.</p>
+    </section>
+
+    <section id="retencao">
+      <h2>Armazenamento e segurança</h2>
+      <p>Mantemos os dados da conta enquanto ela estiver ativa. Após a exclusão, eles são apagados em até <mark>30</mark> dias, salvo quando a lei exigir a guarda (registros de acesso, por exemplo, são mantidos por 6 meses).</p>
+      <p>Usamos medidas como <mark>criptografia e controle de acesso</mark>. Nenhum sistema é totalmente imune a falhas; incidentes relevantes serão comunicados a você e à ANPD, conforme a lei.</p>
+    </section>
+
+    <section id="direitos">
+      <h2>Seus direitos</h2>
+      <p>Pelo artigo 18 da LGPD, você pode pedir:</p>
+      <ul>
+        <li>confirmação do tratamento e acesso aos seus dados;</li>
+        <li>correção de dados incompletos ou desatualizados;</li>
+        <li>anonimização, bloqueio ou eliminação de dados desnecessários;</li>
+        <li>portabilidade e informação sobre compartilhamentos;</li>
+        <li>revogação do consentimento e eliminação dos dados tratados com base nele.</li>
+      </ul>
+      <p>Você também pode apresentar reclamação à Agência Nacional de Proteção de Dados (ANPD).</p>
+    </section>
+
+    <section id="exclusao">
+      <h2>Excluir conta e dados</h2>
+      <p>No aplicativo, acesse <mark>Meu mural &gt; Excluir conta</mark>. Se preferir, envie um e-mail para <mark>pkf.amaral@gmail.com</mark> com o assunto “Exclusão de dados”.</p>
+    </section>
+
+    <section id="criancas">
+      <h2>Crianças e adolescentes</h2>
+      <p>O aplicativo não é destinado a menores de <mark>13</mark> anos. Se você acredita que coletamos dados de uma criança sem autorização dos responsáveis, entre em contato para que sejam apagados.</p>
+    </section>
+
+    <section id="mudancas">
+      <h2>Mudanças e contato</h2>
+      <p>Podemos atualizar esta política. Mudanças importantes serão avisadas no aplicativo.</p>
+      <p>Encarregado de dados: <mark>Priscylla Amaral</mark>, <mark>pkf.amaral@gmail.com</mark>.</p>
+    </section>
+  </main>
+
+  <footer>© 2026 <mark>priscylla Amaral</mark></footer>
+</div>
+</body>
+</html>
